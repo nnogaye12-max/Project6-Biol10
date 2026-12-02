@@ -8,7 +8,8 @@ nav{background:var(--deep);display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;paddin
 nav .brand{color:#fff;font-weight:700;margin-right:auto;text-decoration:none}
 nav a{color:#cfe7e6;text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current]{color:#fff;border-bottom-color:#7fd3a2}
-.hero{background:linear-gradient(180deg,var(--deep),var(--sea));color:#fff;padding:4.5rem 1.5rem 5rem}
+.hero{background:linear-gradient(180deg,rgba(11,60,73,.78),rgba(11,60,73,.55)),url(images/ocean-plastic.jpg) center/cover no-repeat;background-color:var(--deep);color:#fff;padding:6rem 1.5rem 7rem}
+.hero h1,.hero p{text-shadow:0 2px 12px rgba(0,0,0,.45)}
 .hero>div{max-width:46rem;margin:0 auto}
 .hero h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.05;margin:0 0 1rem}
 .hero p{font-size:1.2rem;max-width:36rem;margin:0}
